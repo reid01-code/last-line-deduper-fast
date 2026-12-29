@@ -1,11 +1,5 @@
 # last-line-deduper-fast
 
-[![make.fun](https://make.fun/badge/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133?ref=wtxbaxzn)
-[![rank](https://make.fun/badge/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133/reid01-code/last-line-deduper-fast/rank.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133?ref=wtxbaxzn)
-[![reward](https://make.fun/badge/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133/reid01-code/last-line-deduper-fast/reward.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133?ref=wtxbaxzn)
-
-Entry for the make.fun bounty
-[last-line deduper, fastest Node](https://make.fun/bounty/u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133?ref=wtxbaxzn):
 dedupe a UTF-8 text file keeping each distinct line at the position of its
 **last** occurrence, byte-exact, trailing newline in and out.
 
